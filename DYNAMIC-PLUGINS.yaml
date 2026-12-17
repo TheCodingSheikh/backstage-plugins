@@ -46,7 +46,7 @@
 
 plugins:
   - path: plugins/entity-scaffolder/entity-scaffolder
-    version: 0.7.0
+    version: 0.8.0
     config: |
       pluginConfig:
         dynamicPlugins:
@@ -128,6 +128,16 @@ plugins:
             thecodingsheikh.backstage-plugin-scaffolder-field-validator:
               scaffolderFieldExtensions:
                 - importName: ScaffolderFieldValidatorExtension
+
+  - path: plugins/scaffolder-select-from-form
+    version: 1.0.0
+    config: |
+      pluginConfig:
+        dynamicPlugins:
+          frontend:
+            thecodingsheikh.backstage-plugin-scaffolder-select-from-form:
+              scaffolderFieldExtensions:
+                - importName: SelectFieldFromFormExtension
 
   # Roadie jumped from Backstage 1.44.2 straight to 1.55.2 — no 1.49.x source exists.
   # 1.44.2 is the closest pin for RHDH 1.10 (Backstage 1.49.4), same as RHDH's own overlay.

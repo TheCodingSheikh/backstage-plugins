@@ -41,6 +41,7 @@ import { SignalsDisplay } from '@backstage/plugin-signals';
 import {
   ScaffolderFieldValidatorExtension,
 } from '../../../plugins/scaffolder-field-validator';
+import { SelectFieldFromFormExtension } from '../../../plugins/scaffolder-select-from-form';
 
 
 const app = createApp({
@@ -89,6 +90,7 @@ const routes = (
     <Route path="/create" element={<ScaffolderPage />} >
       <ScaffolderFieldExtensions>
         <ScaffolderFieldValidatorExtension />
+        <SelectFieldFromFormExtension />
       </ScaffolderFieldExtensions>
     </Route>
     <Route path="/api-docs" element={<ApiExplorerPage />} />

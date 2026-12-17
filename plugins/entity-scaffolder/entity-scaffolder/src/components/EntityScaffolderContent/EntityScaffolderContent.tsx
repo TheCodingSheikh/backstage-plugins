@@ -28,6 +28,7 @@ import {
 import { EmbeddedScaffolderWorkflow } from '@frontside/backstage-plugin-scaffolder-workflow';
 import { SelectFieldFromApiExtension } from '@roadiehq/plugin-scaffolder-frontend-module-http-request-field';
 import { ScaffolderFieldValidatorExtension } from '@thecodingsheikh/backstage-plugin-scaffolder-field-validator';
+import { SelectFieldFromFormExtension } from '@thecodingsheikh/backstage-plugin-scaffolder-select-from-form';
 import { entityScaffolderEditPermission } from '@thecodingsheikh/backstage-plugin-entity-scaffolder-common';
 
 import {
@@ -139,6 +140,7 @@ export const EntityScaffolderContent = () => {
           <EntityTagsPickerFieldExtension />
           <RepoBranchPickerFieldExtension />
           <ScaffolderFieldValidatorExtension />
+          <SelectFieldFromFormExtension />
         </ScaffolderFieldExtensions>
       </EmbeddedScaffolderWorkflow>
     </SecretsContextProvider>

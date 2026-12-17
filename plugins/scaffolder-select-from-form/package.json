@@ -1,0 +1,57 @@
+{
+  "name": "@thecodingsheikh/backstage-plugin-scaffolder-select-from-form",
+  "version": "1.0.0",
+  "license": "Apache-2.0",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "publishConfig": {
+    "access": "public"
+  },
+  "backstage": {
+    "role": "frontend-plugin",
+    "pluginId": "scaffolder-select-from-form",
+    "pluginPackages": [
+      "@thecodingsheikh/backstage-plugin-scaffolder-select-from-form"
+    ]
+  },
+  "configSchema": {
+    "$schema": "https://backstage.io/schema/config-v1",
+    "type": "object"
+  },
+  "sideEffects": false,
+  "scripts": {
+    "start": "backstage-cli package start",
+    "build": "backstage-cli package build",
+    "lint": "backstage-cli package lint",
+    "test": "backstage-cli package test",
+    "clean": "backstage-cli package clean",
+    "prepack": "backstage-cli package prepack",
+    "postpack": "backstage-cli package postpack"
+  },
+  "dependencies": {
+    "@backstage/core-plugin-api": "^1.12.4",
+    "@backstage/plugin-scaffolder": "^1.36.1",
+    "@backstage/plugin-scaffolder-react": "^1.20.0",
+    "@material-ui/core": "^4.9.13",
+    "zod": "^3.22.4"
+  },
+  "peerDependencies": {
+    "react": "^16.13.1 || ^17.0.0 || ^18.0.0"
+  },
+  "devDependencies": {
+    "@backstage/cli": "^0.36.0",
+    "@backstage/core-app-api": "^1.19.6",
+    "@backstage/dev-utils": "^1.1.21",
+    "@backstage/test-utils": "^1.7.16",
+    "@rjsf/core": "^5.0.0",
+    "@rjsf/utils": "^5.0.0",
+    "@rjsf/validator-ajv8": "^5.0.0",
+    "@testing-library/jest-dom": "^6.0.0",
+    "@testing-library/react": "^14.0.0",
+    "@testing-library/user-event": "^14.0.0",
+    "react": "^16.13.1 || ^17.0.0 || ^18.0.0"
+  },
+  "files": [
+    "dist"
+  ]
+}

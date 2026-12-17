@@ -37,6 +37,10 @@ jest.mock('@thecodingsheikh/backstage-plugin-scaffolder-field-validator', () => 
   ScaffolderFieldValidatorExtension: () => null,
 }));
 
+jest.mock('@thecodingsheikh/backstage-plugin-scaffolder-select-from-form', () => ({
+  SelectFieldFromFormExtension: () => null,
+}));
+
 const mockPermissionApi = (result: AuthorizeResult.ALLOW | AuthorizeResult.DENY) => ({
   authorize: jest.fn(async () => ({ result } as const)),
   authorizeConditional: jest.fn(async () => ({ result } as const)),
